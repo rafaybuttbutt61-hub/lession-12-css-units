@@ -1,0 +1,62 @@
+.box-percent{
+
+width: 50%;
+height: 100px;
+border-color: lightgreen;
+border-width: 5%;
+border-style: double;
+background-color: lightgreen;
+border-radius: 20%;
+}
+.box-px{
+width: 200px;
+height: 150px;
+border-color: lightblue;
+border-width: 5px;
+border-style: double;
+margin: 20px;
+background-color: lightblue;
+border-radius: 5px;
+
+}
+.parent-em{
+font-size: 1.5em;
+
+}
+.child-rem{
+    font-size: 2rem;
+}
+.big-box{
+border-color: peachpuff;
+width: 50vw;
+height: 30vh;
+border-style: double;
+background: linear-gradient(to left, skyblue,green,crimson);
+font-style: italic;
+font-size: 5vmin;
+margin-top: 3vmax;
+overflow-y: scroll;
+padding: 10px;
+
+}
+.box-max{
+    border-style: double;
+    border-color: black;
+width:90%;
+max-width:300px;
+height:auto;
+max-height: 200px;
+
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-color: lightgray;
+
+}
+.paragraph{
+    width: 50ch;
+font-size: 16px;
+padding: 10px;
+background-color: #f9f9f9;    
+}
+
